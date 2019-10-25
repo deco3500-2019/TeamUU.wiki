@@ -85,9 +85,6 @@ c. Could you give me some advice about improving our concept, interface and inte
 
 
 ## Step 4
-### Evaluation and analyze using the prototype
-
-## Step 5
 ### Medium Fidelity Prototype Documentation
 2.1.Concept development and the prototype 
 The targeted user group are decided more specific than the last prototype’s that change from all neurotypical person to neurotypical person who lives or works with ASD. Base on the feedback from the last evaluation and the result from further research (literature review, interview the experts), we decide to design a phone game that interaction function and education function can perform better than the last prototype for improving neurotypical person’s understanding of ASD. By giving the users two modes, neurotypical mode and ASD mode, users can get a strong sense of ASD’s difficulty (disordered world) by comparison.
@@ -134,7 +131,7 @@ Other feedback from the interview:
 2. It is a stand-alone game, need social function.
 
 
-## Step 6
+## Step 5
 ### Final Prototype Documentation
 After investigate and evaluate, we decide to follow social and educate function for designing our last prototype. We pay our attention to light and sound as children with autism are very sensitive to them. We give up the AR game form because it cannot give people any reflection. Users will think if it is a good game rather than if they understand the autistic feelings. What we want to do is an AR application which can be played by the Google VR glasses and users can wear it to
 talk with others. It can bring the real experience that Autistic people feel.
@@ -157,7 +154,7 @@ Third, how to further integrate the game into a whole. As a prototype, its main 
 
 Figure: Interface
 
-## Step 7
+## Step 6
 ### Demonstration
 
 After the successful simulation experiment of the final prototype and the teacher's suggestion in the workshop, we decided to try this application on AR glasses, so that the effect of light and sound can be restored to the greatest extent and it is also convenient for wearers.
@@ -176,7 +173,7 @@ https://www.newgenapps.com/blog/augmented-reality-apps-ar-examples-success
 Augmented Reality and Virtual Reality
 https://link.springer.com/content/pdf/10.1007/978-3-319-64027-3.pdf
 
-Mixing psychology and HCI in evaluation of augmented reality mental health technology
+Mixing psychology and HCI in the evaluation of augmented reality mental health technology
 https://dl.acm.org/citation.cfm?id=1979898
 
 7 WAYS AUGMENTED REALITY CAN IMPACT AUTISM SPECTRUM DISORDER
